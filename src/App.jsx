@@ -3,7 +3,7 @@ import { BrowserRouter as Router, Routes, Route } from 'react-router-dom';
 import Dashboard from './pages/Dashboard';
 import Logs from './pages/Logs';
 import Navbar from './components/layout/Navbar';
-import { useLocalStorage } from './hooks/UseLocalStorage';
+import { useLocalStorage } from './hooks/useLocalStorage';
 
 function App() {
   const [pin, setPin] = useLocalStorage('saku_pin', null);
